@@ -14,3 +14,8 @@ NOW:
 4)git push 
 
 All done .. Hooray ..
+
+After this , i have created another branch called "zombieattack2"and merged it with the main branch.
+
+Now if i try to merge this , i am getting a merge conflict,
+now we will solve the conflict and merge it also with the main.
